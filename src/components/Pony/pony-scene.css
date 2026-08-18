@@ -1,0 +1,14 @@
+.pony-scene {
+  width: 100%;
+  height: min(70vh, 680px);
+  min-height: 420px;
+  overflow: hidden;
+  border: 1px solid #b998d1;
+  border-radius: 1rem;
+}
+
+.pony-scene canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
